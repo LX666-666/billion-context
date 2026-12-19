@@ -1179,6 +1179,7 @@ export function handlePluginSessionName(payload: string, res: import("node:http"
     res.end(JSON.stringify({ ok: true, conversationId }));
 }
 
+
 // #1685: the conversation_id tool parameter is GONE from the manifest — the
 // model must never see or echo a conversation id (zero-injection identity:
 // the proxy routes by outbound tool_use witness / body id / single-active

@@ -996,6 +996,7 @@ export async function handleAdminRoute(req: http.IncomingMessage, res: http.Serv
             return;
         }
     }
+
     if (req.method === "POST" && req.url === "/__bili/agent-providers") {
         // #2336 agent-registry fallback: a plugin host reports its dialing
         // recipes (key bytes resolved in the agent's memory). Names only in
